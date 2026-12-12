@@ -1,0 +1,13 @@
+[22-May-2018 12:27:51 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/CustomerSegment/CustomerSegmentNew.php(143): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[29-Mar-2019 08:11:47 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[29-Mar-2019 08:11:47 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/CustomerSegment/CustomerSegmentView.php(28): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83

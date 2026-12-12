@@ -1,0 +1,86 @@
+[11-Apr-2018 15:45:09 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:79
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(79): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentView.php(28): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 79
+[07-May-2018 10:21:06 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php(149): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[09-Jun-2018 23:05:46 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php(149): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[09-Jun-2018 23:05:46 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentNew.php(144): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[09-Jun-2018 23:05:46 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentNew.php(144): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[09-Jun-2018 23:05:46 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentView.php(28): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[19-Jun-2018 14:47:25 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 11
+[19-Jun-2018 14:47:25 Asia/Kolkata] PHP Notice:  Undefined index: ProductSegmentRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 12
+[19-Jun-2018 14:47:25 Asia/Kolkata] PHP Notice:  Undefined variable: ProductSegmentMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 15
+[19-Jun-2018 14:47:25 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[19-Jun-2018 14:47:25 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php(149): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[31-Aug-2018 15:06:51 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentNew.php on line 11
+[31-Aug-2018 15:06:51 Asia/Kolkata] PHP Notice:  Undefined index: ProductSegmentRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentNew.php on line 12
+[31-Aug-2018 15:06:51 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[31-Aug-2018 15:06:51 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentNew.php(144): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[31-Aug-2018 15:27:36 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[31-Aug-2018 15:27:36 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentView.php(28): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[31-Aug-2018 16:16:18 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 11
+[31-Aug-2018 16:16:18 Asia/Kolkata] PHP Notice:  Undefined index: ProductSegmentRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 12
+[31-Aug-2018 16:16:18 Asia/Kolkata] PHP Notice:  Undefined variable: ProductSegmentMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php on line 15
+[31-Aug-2018 16:16:18 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[31-Aug-2018 16:16:18 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegment_PackSize.php(149): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[12-Nov-2019 11:12:44 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[12-Nov-2019 11:12:44 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/ProductSegment/ProductSegmentView.php(28): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[13-May-2026 07:04:52 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php on line 83
+[13-May-2026 07:04:52 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1' in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php:84
+Stack trace:
+#0 /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php(84): PDOStatement->execute()
+#1 /home/g1es83v0t7c3/public_html/RS/pages/ProductSegment/ProductSegmentView.php(28): include('/home/g1es83v0t...')
+#2 {main}
+  thrown in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php on line 84

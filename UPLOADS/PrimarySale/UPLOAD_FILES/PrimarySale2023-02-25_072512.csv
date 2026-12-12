@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Quantity,Rate,Category
+TDP/D/04/2628/23,12/01/2023,C33A0007,ALPHA BIO SOLUTIONS,FB-BSB0050,100,45,OTHERS

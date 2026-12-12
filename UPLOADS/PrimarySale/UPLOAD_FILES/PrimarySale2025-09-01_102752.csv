@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TD/D/02/03664/26    ,20/08/2025,C05S0002R  ,S.A.DIAGNOSTICS-R,205130940020,16/06/2025,16/11/2025,5,1871.1,RPP

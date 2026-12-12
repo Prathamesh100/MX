@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TDP/D/04/4166/25    ,05/02/2025,C27O0026-C,ORIGIN SCIENTIFIC-CHENNAI,FB-IJI0750,20/11/2024,31/10/2026,306,425,SD

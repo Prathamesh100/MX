@@ -1,0 +1,260 @@
+#Viewth
+{
+	padding:4px;
+}
+#Viewtd
+{
+	padding-bottom:2px;
+	padding-top:2px;
+	padding-right:4px;
+	padding-left:4px;
+}
+
+#Nav-adon > .nav-pill:hover
+{
+	/*background:#72BF72 !important;
+	/*border-color:#72BF72 !important;/*59B459*/
+	border:1px solid #A6EBA6 !important;/*8BD18B*/
+	padding:0% !important;
+	box-shadow:0px 0px 6px #59B459;
+}
+
+#Nav-adon > .nav-link:active
+{
+	background:#59B459 !important;
+	border-color:#59B459 !important;
+}
+
+#Nav-settings > .nav-link:hover
+{
+	border-color:#E6A223 !important;
+	transition-duration:1s !important;
+	color:#E6A223 !important;
+}
+
+#Nav-settings > .nav-link:active
+{
+	border-color:#E6A223 !important;
+	color:#E6A223 !important;
+}
+
+.nav-tabs>li>.active {
+	color:#FFFFFF !important;
+  	background-color: #20a8d8 !important;
+	}
+
+#toast-container > .toast:before {
+    position: relative;
+    font-family: FontAwesome;
+    font-size: 24px;
+    line-height: 18px;
+    float: left;
+    margin-left: -1em;
+    color: #FFF;
+   /* padding-right: 0.5em;
+    margin-right: 0.5em;*/
+}    
+
+#toast-container > .toast-error:before {
+    /*content: "\f12a";*/
+	content:none;
+    color: white;
+}
+/*==========================================*/
+
+/*CSS for Input type file*/
+.btn-file {
+    position: relative;
+    overflow: hidden;
+}
+.btn-file input[type=file] {
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 10%;
+    min-height: 100%;
+    font-size: 100px;
+    text-align: right;
+    filter: alpha(opacity=0);
+    opacity: 0;
+    outline: none;
+    background: white;
+    cursor: inherit;
+    display: block;
+}
+
+.input-groupCustom {
+  position: relative;
+  display: table;
+  border-collapse: separate;
+}
+
+.input-groupCustom .form-control {
+  position: relative;
+  z-index: 2;
+  float: left;
+  width: 100%;
+  margin-bottom: 0;
+}
+.input-groupCustom .form-control:focus {
+  z-index: 3;
+}
+.input-groupCustom-lg > .form-control,
+.input-groupCustom-lg > .input-groupCustom-addon,
+.input-groupCustom-lg > .input-groupCustom-btn > .btn {
+  height: 46px;
+  padding: 10px 16px;
+  font-size: 18px;
+  line-height: 1.3333333;
+  border-radius: 6px;
+}
+select.input-groupCustom-lg > .form-control,
+select.input-groupCustom-lg > .input-groupCustom-addon,
+select.input-groupCustom-lg > .input-groupCustom-btn > .btn {
+  height: 46px;
+  line-height: 46px;
+}
+textarea.input-groupCustom-lg > .form-control,
+textarea.input-groupCustom-lg > .input-groupCustom-addon,
+textarea.input-groupCustom-lg > .input-groupCustom-btn > .btn,
+select[multiple].input-groupCustom-lg > .form-control,
+select[multiple].input-groupCustom-lg > .input-groupCustom-addon,
+select[multiple].input-groupCustom-lg > .input-groupCustom-btn > .btn {
+  height: auto;
+}
+.input-groupCustom-sm > .form-control,
+.input-groupCustom-sm > .input-groupCustom-addon,
+.input-groupCustom-sm > .input-groupCustom-btn > .btn {
+  height: 30px;
+  padding: 5px 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  border-radius: 3px;
+}
+select.input-groupCustom-sm > .form-control,
+select.input-groupCustom-sm > .input-groupCustom-addon,
+select.input-groupCustom-sm > .input-groupCustom-btn > .btn {
+  height: 30px;
+  line-height: 30px;
+}
+textarea.input-groupCustom-sm > .form-control,
+textarea.input-groupCustom-sm > .input-groupCustom-addon,
+textarea.input-groupCustom-sm > .input-groupCustom-btn > .btn,
+select[multiple].input-groupCustom-sm > .form-control,
+select[multiple].input-groupCustom-sm > .input-groupCustom-addon,
+select[multiple].input-groupCustom-sm > .input-groupCustom-btn > .btn {
+  height: auto;
+}
+.input-groupCustom-addon,
+.input-groupCustom-btn,
+.input-groupCustom .form-control {
+  display: table-cell;
+  
+}
+.input-groupCustom-addon:not(:first-child):not(:last-child),
+.input-groupCustom-btn:not(:first-child):not(:last-child),
+.input-groupCustom .form-control:not(:first-child):not(:last-child) {
+  border-radius: 0;
+}
+.input-groupCustom-addon,
+.input-groupCustom-btn {
+  width: 1%;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.input-groupCustom-addon {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1;
+  color: #555;
+  text-align: center;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.input-groupCustom-addon.input-sm {
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+.input-groupCustom-addon.input-lg {
+  padding: 10px 16px;
+  font-size: 18px;
+  border-radius: 6px;
+}
+.input-groupCustom-addon input[type="radio"],
+.input-groupCustom-addon input[type="checkbox"] {
+  margin-top: 0;
+}
+.input-groupCustom .form-control:first-child,
+.input-groupCustom-addon:first-child,
+.input-groupCustom-btn:first-child > .btn,
+.input-groupCustom-btn:first-child > .btn-group > .btn,
+.input-groupCustom-btn:first-child > .dropdown-toggle,
+.input-groupCustom-btn:last-child > .btn:not(:last-child):not(.dropdown-toggle),
+.input-groupCustom-btn:last-child > .btn-group:not(:last-child) > .btn {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.input-groupCustom-addon:first-child {
+  border-right: 0;
+}
+.input-groupCustom .form-control:last-child,
+.input-groupCustom-addon:last-child,
+.input-groupCustom-btn:last-child > .btn,
+.input-groupCustom-btn:last-child > .btn-group > .btn,
+.input-groupCustom-btn:last-child > .dropdown-toggle,
+.input-groupCustom-btn:first-child > .btn:not(:first-child),
+.input-groupCustom-btn:first-child > .btn-group:not(:first-child) > .btn {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.input-groupCustom-addon:last-child {
+  border-left: 0;
+}
+.input-groupCustom-btn {
+  position: relative;
+  font-size: 0;
+  white-space: nowrap;
+}
+.input-groupCustom-btn > .btn {
+  position: relative;
+}
+.input-groupCustom-btn > .btn + .btn {
+  margin-left: -1px;
+}
+.input-groupCustom-btn > .btn:hover,
+.input-groupCustom-btn > .btn:focus,
+.input-groupCustom-btn > .btn:active {
+  z-index: 2;
+}
+.input-groupCustom-btn:first-child > .btn,
+.input-groupCustom-btn:first-child > .btn-group {
+  margin-right: -1px;
+}
+.input-groupCustom-btn:last-child > .btn,
+.input-groupCustom-btn:last-child > .btn-group {
+  z-index: 2;
+  margin-left: -1px;
+}
+
+
+/********************************************************************************************************************************************************************/
+@media screen and (min-width: 768px) {
+    #adv-search {
+        
+        margin: 0 auto;
+    }
+    .dropdown.dropdown-sm {
+        position: static !important;
+    }
+    .dropdown.dropdown-sm .dropdown-menu {
+        
+    }
+}
+.card-header /* added by prachi*/
+{
+padding:10px;
+padding-left:20px;
+}

@@ -1,0 +1,13 @@
+1. PO javascript validation call missing on Next button.
+
+2. customer and value validation order to be checked for PO.
+
+3. File download option on view
+
+4. file download option on edit - done
+
+5.disable product segment selection if installation doc set for child record.
+
+6. Distributor and customer validation for logged in user's designations region , territory and hq
+
+7. PO doesnt remain selected. on installation doc in readonly mode

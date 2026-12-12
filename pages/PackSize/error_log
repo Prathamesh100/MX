@@ -1,0 +1,129 @@
+[09-Apr-2018 12:26:14 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:79
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(79): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php(41): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 79
+[18-Apr-2018 16:01:11 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S22]: Column not found: 1054 Unknown column 'p.UOMRecID' in 'on clause'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php:39
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php(39): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php on line 39
+[18-Apr-2018 16:13:21 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '100' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:76
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(76): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 76
+[20-Apr-2018 13:19:06 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:81
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(81): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(103): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 81
+[20-Apr-2018 13:19:35 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:81
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(81): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(103): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 81
+[21-Apr-2018 10:10:57 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:81
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(81): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(103): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 81
+[24-Apr-2018 10:05:18 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:81
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(81): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(103): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 81
+[27-Apr-2018 15:49:35 Asia/Kolkata] PHP Fatal error:  Call to undefined function checkTDuplicate() in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 64
+[27-Apr-2018 15:50:05 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(114): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[02-May-2018 15:49:54 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php(43): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[02-May-2018 15:50:12 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(114): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[13-Jun-2018 14:25:45 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[13-Jun-2018 14:25:45 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(114): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[13-Jun-2018 15:04:40 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[13-Jun-2018 15:04:40 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php(43): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[19-Jun-2018 16:06:51 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[19-Jun-2018 16:07:05 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[19-Jun-2018 16:21:39 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[20-Jun-2018 13:19:29 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[20-Jun-2018 13:19:47 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[20-Jun-2018 13:20:27 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[20-Jun-2018 13:45:30 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[20-Jun-2018 14:28:21 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-14-3' for key 'PackSize'' in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php:86
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 86
+[31-Aug-2018 14:48:54 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 11
+[31-Aug-2018 14:48:54 Asia/Kolkata] PHP Notice:  Undefined index: PackSizeRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php on line 12
+[31-Aug-2018 14:48:54 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[31-Aug-2018 14:48:54 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeNew.php(114): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[04-Nov-2019 16:10:04 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[04-Nov-2019 16:10:04 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/PackSize/PackSizeView.php(43): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83

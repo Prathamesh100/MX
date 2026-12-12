@@ -1,0 +1,3 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Quantity,Rate,Category,,
+TDP/D/04/2547/23,04/01/2023,C27W0009,WellCare Enterprises,FN-EXT5000,4,450,OTHERS,,
+TDP/D/04/2535/23,31/12/2022,C29V0005,VYDIKIYA SURGICALS,FN-EXT5000,8,315,OTHERS,,

@@ -1,0 +1,3 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TD/D/02/08937/25    ,21/03/2025,C18A0025  ,A. B. ENTERPRISE,209131300030        ,04/03/2025,03/03/2026,2,6000,MIC-R
+TD/D/02/08937/25    ,21/03/2025,C18A0025  ,A. B. ENTERPRISE,209131330030        ,22/01/2025,21/01/2026,1,6000,MIC-R

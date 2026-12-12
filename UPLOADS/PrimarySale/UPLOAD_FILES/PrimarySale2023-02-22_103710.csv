@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Quantity,Rate,Category
+TDP/D/04/2643/23    ,13/01/2023,C01M0004  ,Mahadev Chemicals,FB-SNP5000          ,40,750,OTHERS

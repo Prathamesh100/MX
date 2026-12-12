@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TDP/D/04/0949/26    ,13/06/2025,C05I0002R  ,INTAS PHARMACEUTICALS LTD-R,FB-NVC0750          ,14/03/2025,29/02/2028,45,1900,SD

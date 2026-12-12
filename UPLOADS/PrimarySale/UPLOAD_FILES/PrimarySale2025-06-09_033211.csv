@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TDP/D/04/0605/26    ,21/05/2025,C02I0001R,INFINITY ENTERPRISES-R,FB-TSP5000,05/03/2025,31/08/2027,8,2500,ENV & SUR DIS

@@ -1,0 +1,62 @@
+<?php
+/**************************************************************************************************************************************************
+SrNo.	Date		Name		Description
+**************************************************************************************************************************************************/
+include '../../common/global.php';
+
+$CustSeg = $_GET['CustSeg'];
+$createdbyid = $_GET['createdbyid'];
+
+$pdo 	= Database::connect();
+$data 	= array();
+$arrCus = array();
+
+
+$SelectDocIndexDetailNew	= $pdo->prepare("SELECT d.RecID as DesignationRecID,d.Designation,d.RegionApplicable,d.TerritoryApplicable,
+                                                d.HeadquarterApplicable,r.RecID AS RegionRecID,
+                                                t.RecID AS TerritoryRecID, hq.RecID AS RegionTerritoryHQRecID,e.RecID AS EmployeeRecID
+                                                FROM employee e 
+                                                LEFT JOIN designation d ON d.RecID= e.DesignationRecID
+                                                LEFT JOIN region r ON r.RecID=e.RegionRecID
+                                                LEFT JOIN region_territory t ON t.RecID=e.TerritoryRecID
+                                                LEFT JOIN region_territory_hq hq ON hq.RecID=e.RegionTerritoryHQRecID
+                                                LEFT JOIN user u ON u.EmployeeRecID=e.RecID
+                                                WHERE u.RecID=$createdbyid");
+$SelectDocIndexDetailNew->execute();
+$SelectDocIndexDetailNewDS	= $SelectDocIndexDetailNew->fetch();
+
+$vDesignationRecID		= $SelectDocIndexDetailNewDS['DesignationRecID'];
+$vRegionApplicable		= $SelectDocIndexDetailNewDS['RegionApplicable'];
+$vTerritoryApplicable	= $SelectDocIndexDetailNewDS['TerritoryApplicable'];
+$vHeadquarterApplicable	= $SelectDocIndexDetailNewDS['HeadquarterApplicable'];
+$vRegionRecID			= $SelectDocIndexDetailNewDS['RegionRecID'];
+$vTerritoryRecID		= $SelectDocIndexDetailNewDS['TerritoryRecID'];
+$vHeadquarterRecID		= $SelectDocIndexDetailNewDS['RegionTerritoryHQRecID'];
+
+
+
+
+
+/*$data['RecID']	         = '';
+$data['CustomerName'] 	 = 'SELECT';
+$arrCus[] 		         = $data;*/
+
+$SelectCustQryTxt = "SELECT * FROM customer WHERE CustomerSegmentRecID=:CustomerSegmentRecID AND Active=1 ";
+if($vRegionRecID>0)$SelectCustQryTxt.=" AND RegionRecID=$vRegionRecID ";
+if($vTerritoryRecID>0)$SelectCustQryTxt.=" AND TerritoryRecID=$vTerritoryRecID ";
+if($vHeadquarterRecID>0)$SelectCustQryTxt.=" AND RegionTerritoryHQRecID=$vHeadquarterRecID";
+$SelectCustQryTxt.=" ORDER BY CustomerName";
+$SelectCustQry = $pdo->prepare($SelectCustQryTxt);
+$SelectCustQry->bindValue('CustomerSegmentRecID',$CustSeg);
+$SelectCustQry->execute();
+
+$Result=$SelectCustQry->fetchAll(PDO::FETCH_ASSOC);
+foreach($Result as $row)
+{
+	//$data['RecID']	        = $row['RecID'];
+	$data['CustomerName'] 	= htmlspecialchars(trim($row['CustomerName']));
+	$arrCus[] 			    = $data;
+}				
+
+echo (json_encode($arrCus));
+?>

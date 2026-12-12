@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TDP/D/04/3546/24    ,22/01/2024,C16B0007  ,BALAJI DRUGS & SURGICALS,FN-EDN24100,31/10/2023,30/09/2025,1,600,INST DISINFECTANTS

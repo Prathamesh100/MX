@@ -1,0 +1,134 @@
+CustomerName,Region,Territory,Headquarter,CustomerSegment,SubSegment
+Sparsh Hospital,Karnataka,Yeshwantpur,Bangalore,Clinical,"DCM,ABD"
+People tree Hospital,Karnataka,Yeshwantpur,Bangalore,Clinical,"RPP,ABD ,Stains"
+Subbaih Hospital,Karnataka,Yeshwantpur,Bangalore,Clinical,"Stains,ABD,RPP"
+M.S.Ramayya hospital,Karnataka,Yeshwantpur,Bangalore,Clinical,ABD
+Shah diagnostic center,Karnataka,Yeshwantpur,Bangalore,Clinical,"ABD,RPP"
+Gokul Metropolis MS Ramaih,Karnataka,Yeshwantpur,Bangalore,Clinical,"RPP,ABD ,Stains"
+Advanced Drug testing lab,Karnataka,Yeshwantpur,Bangalore,Industrial,DCM
+Saptagiri Hospital and Medical college,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,ABD,Stains"
+Dept of Soil sciences IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Pathology lab 1 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Pathology lab 2 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Biotechnology  lab 1 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Biotechnology  lab 2 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Tissue culture lab1 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Dept of Tissue culture lab2 IIHR,Karnataka,Hesarghatta,Bangalore,Industrial,"DCM,Bases"
+Meenakshi Hospital,Karnataka,Banashankri,Bangalore,Clinical,ABD
+PES ,Karnataka,Banashankri,Bangalore,Clinical,"ABD,DCM"
+Dayanand Sagar engineering college,Karnataka,Banashankri,Bangalore,Clinical,DCM
+Sagar Hospital,Karnataka,Banashankri,Bangalore,Clinical,Stains
+Daivik Hospital,Karnataka,Banashankri,Bangalore,Clinical,RPM
+Max Path lab,Karnataka,Banashankri,Bangalore,Clinical,"DCM,ABD"
+Excellcare Hospital,Karnataka,Banashankri,Bangalore,Clinical,ABD
+Sevakshetra Hospital,Karnataka,Banashankri,Bangalore,Clinical,STAINS
+Sairam Hospital,Karnataka,Banashankri,Bangalore,Clinical,ABD
+Prashant diagnostics,Karnataka,Banashankri,Bangalore,Clinical,"RPP,ABD ,Stains"
+SBL Biotech,Karnataka,Banashankri,Bangalore,Industrial,DCM
+Deepak Hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Dr Malati Manipal Hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Trinity diagnostics,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Bangalore Hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Sun diagnostic laboratory,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+SDACC diagnostics/lalbhag Nurisng home,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Drug testing laboratory,Karnataka,Jaynagar,Bangalore,Industrial,DCM
+Sagar Hospital,Karnataka,Jaynagar,Bangalore,Clinical,"Stains,ABD"
+Raghav diagnostics,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Shanti research center,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Prabha eye hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Cloudnine fertility center,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Netradhama eye hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Apollo spectra Hospitals,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Jain college,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Anand Clini-Chem laboratory,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Apollo Hospitals,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains,DCM"
+Fortis Hospital,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+SRL Diagnostics,Karnataka,Jaynagar,Bangalore,Clinical,"RPP,ABD ,Stains"
+Shri Medical center,Karnataka,Jaynagar,Bangalore,Clinical,"AST,DCM"
+Shankara Cancer Hospital,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+Rangadore Hospital,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,RPP"
+Shekhar Hospital,Karnataka,Chamrajpet,Bangalore,Clinical,RPP
+Delta Diagnostics,Karnataka,Chamrajpet,Bangalore,Clinical,ABD
+Samaarth lab,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+Radocs diagnostics,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+Asian diagnostics,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+Bharati Nursing home,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+BMS Hospital,Karnataka,Chamrajpet,Bangalore,Clinical,"ABD,Stains"
+KIMS Hospital and Medical college,Karnataka,Chamrajpet,Bangalore,Clinical,DCM
+Bangalore Medical college,Karnataka,Chamrajpet,Bangalore,Clinical,DCM
+Victoria Hospital,Karnataka,Chamrajpet,Bangalore,Clinical,"DCM,ABD"
+INU,Karnataka,Chamrajpet,Bangalore,Clinical,"DCM,ABD"
+Central Semen Processing lab,Karnataka,Hesarghatta,Bangalore,Industrial,SD
+State Semen processing lab,Karnataka,Hesarghatta,Bangalore,Industrial,SD
+Kalpavrusksha Bio systems,Karnataka,Magadi road,Bangalore,Industrial,DCM
+Wexford Lab,Karnataka,Tumkuru,Tumkuru,Industrial,"DCM,SD"
+Neo Foods,Karnataka,Tumkuru,Tumkuru,Industrial,DCM
+Margo Bio Control,Karnataka,Tumkuru,Tumkuru,Industrial,BASES
+Liveon Biolabs,Karnataka,Tumkuru,Tumkuru,Industrial,DCM
+Samarth Life Sciences,Karnataka,Tumkuru,Tumkuru,Industrial,"DCM,SD"
+Olive Life Sciences,Karnataka,Tumkuru,Tumkuru,Industrial,DCM
+Multiplex Biotech,Karnataka,Tumkuru,Tumkuru,Industrial,"DCM,Bases"
+Himalaya,Karnataka,Nelamangala,Bangalore,Industrial,"DCm,SD,Bases"
+Sami Biotech,Karnataka,Nelamangala,Bangalore,Industrial,DCM
+Sartorious,Karnataka,Nelamangala,Bangalore,Industrial,"RPP,DCM"
+Biogen Extracts,Karnataka,Nelamangala,Bangalore,Industrial,"DCM,SD"
+Zeventas Healthcare,Karnataka,Nelamangala,Bangalore,Industrial,Quotes sent
+Reci Pharma/kemwell,Karnataka,Nelamangala,Bangalore,Industrial,"DCM,SD samples submitted"
+Therindax Life sciences,Karnataka,Nelamangala,Bangalore,Industrial,DCM
+Kemwell Bio pharma,Karnataka,Nelamangala,Bangalore,Industrial,RPP Samples submitted
+MILLITARY HOSPITAL,Karnataka,Belagavi,Belagavi,Clinical,ABD
+J.N.MC,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+BIMS,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+SUVIDHA LAB,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+JEEVAN DIAGNOSTIC,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+HI-TECH LAB,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+DISHA LAB,Karnataka,Belagavi,Belagavi,Clinical,"DCM,ABD"
+HLL,Karnataka,Sankeshwar,Belagavi,Industrial,DCM
+VIJAYKANT DAIRY,Karnataka,Neginhal,Belagavi,Industrial,SD
+YALLUR HOSPITAL,Karnataka,Yellur,Belagavi,Clinical,ABD
+ANAND LIFE SCIENCE ,Karnataka,Belagavi,Belagavi,Industrial,Samples submitted
+BLDE MEDICAL COLLAGE ,Karnataka,Bijapur,Bijapur,Clinical,ABD
+ALAMEEN MEDICAL COLLAGE,Karnataka,Bijapur,Bijapur,Clinical,"ABD,DCM"
+VATSALYA HOSPITAL,Karnataka,Bijapur,Bijapur,Clinical,ABD
+KARIGOUS LAB,Karnataka,Bijapur,Bijapur,Clinical,"ABD,Stains"
+KARSHAK AGRI BIOTECH,Karnataka,Bijapur,Bijapur,Industrial,DCM
+KULKARNI LABORATORY,Karnataka,Bijapur,Bijapur,Clinical,ABD
+"HORTICULTURE COLLAGE,Bagalkot",,,,,
+DEPT OF MICROBIOLOGY,Karnataka,Bagalkot,Bagalkot,Industrial,DCM
+BIOCONTROL LAB,Karnataka,Bagalkot,Bagalkot,Industrial,DCM
+TISSUE CULTURE LAB,Karnataka,Bagalkot,Bagalkot,Industrial,DCM
+BIOCONTROL LAB,Karnataka,Bagalkot,Bagalkot,Industrial,DCM
+NIJALINGAPPA MEDICAL COLLAGE,Karnataka,Bagalkot,Bagalkot,Clinical,"ABD,DCM"
+LIFE LINE DIAGNOSTIC CENTRE,Karnataka,Bagalkot,Bagalkot,Clinical,ABD
+MISKIN LABOROTARY,Karnataka,Bagalkot,Bagalkot,Clinical,"ABD,Stains"
+SHANTI HOSPITAL,Karnataka,Bagalkot,Bagalkot,Clinical,ABD
+SUDA DIAGNOSTIC,Karnataka,Bagalkot,Bagalkot,Clinical,Stains
+E.S.I HOSPITAL/MEDICAL COLLAGE,Karnataka,Gulbarga,Gulbarga,Clinical,DCM
+G.I.M.S,Karnataka,Gulbarga,Gulbarga,Clinical,DCM
+BASAVESHWAR HOSPITAL,Karnataka,Gulbarga,Gulbarga,Clinical,"DCM,ABD"
+M.R.M.C,Karnataka,Gulbarga,Gulbarga,Clinical,"ABD,DCM"
+K.B.N HOSPITAL,Karnataka,Gulbarga,Gulbarga,Clinical,"DCM,ABD,STAINs"
+APOLLO DIAGNOSTIC,Karnataka,Gulbarga,Gulbarga,Clinical,"AST,DCM"
+POOJA DIAGNOSTIC,Karnataka,Gulbarga,Gulbarga,Clinical,ABD
+MEDISCAN DIAGNOSTIC,Karnataka,Gulbarga,Gulbarga,Clinical,ABD
+BINDU DIAGNOSTIC,Karnataka,Gulbarga,Gulbarga,Clinical,ABD
+BIDAR INSTITUTE OF MEDICAL SCIENCE,Karnataka,Bidar,Bidar,Clinical,DCM
+VETERNARYU COLLEGE MICRO DEPT,Karnataka,Bidar,Bidar,Industrial,"DCM,Bases"
+VETERNARYU COLLEGE MED DEPT,Karnataka,Bidar,Bidar,Industrial,"DCM,Bases"
+S.M.S DIAGNOSTICS,Karnataka,Bidar,Bidar,Clinical,ABD
+PRIME DIAGNOSTICS,Karnataka,Bidar,Bidar,Clinical,ABD
+VETERNARY COLLEGE,Karnataka,Bidar,Bidar,Industrial,DCM
+SHILPA MEDICARE,Karnataka,Raichur,Raichur,Industrial,"RVSEB,DCM"
+SHILPA MEDICARE,Karnataka,Raichur,Raichur,Industrial,"RVSEB,DCM"
+SHILPA MEDICARE,Karnataka,Raichur,Raichur,Industrial,"RVSEB,DCM"
+SHILPA MEDICARE,Karnataka,Raichur,Raichur,Industrial,"RVSEB,DCM"
+SHILPA MEDICARE,Karnataka,Raichur,Raichur,Industrial,"RVSEB,DCM"
+R.I.M.S,Karnataka,Raichur,Raichur,Clinical,"DCM,ABD"
+USHA DIAGNOSTIC,Karnataka,Raichur,Raichur,Clinical,ABD
+PATHLAB,Karnataka,Raichur,Raichur,Clinical,"Stains,ABD"
+NAVODAY MEDICAL/HOSPITAL,Karnataka,Raichur,Raichur,Clinical,"ADB,DCM"
+TUNGE DIAGNOSTIC,Karnataka,Raichur,Raichur,Clinical,ABD
+"AGRICOLLEGE,DEPT OF ORGANIC FARMING",Karnataka,Raichur,Raichur,Industrial,"DCM,Bases"
+"AGRICOLLEGE,DEPT OF MICROBIOLOGY",Karnataka,Raichur,Raichur,Industrial,"DCM,Bases"
+"AGRICOLLEGE,DEPT OF MICROBIOLOGY",Karnataka,Raichur,Raichur,Industrial,"DCM,Bases"
+"AGRICOLLEGE,DEPT O FPLANT PATHOLOGY",Karnataka,Raichur,Raichur,Industrial,"DCM,Bases"

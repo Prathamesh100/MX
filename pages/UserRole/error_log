@@ -1,0 +1,66 @@
+[09-Apr-2018 11:39:23 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S02]: Base table or view not found: 1146 Table 'MX_retail_sale.UserRole' doesn't exist' in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php:39
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(39): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php on line 39
+[09-Apr-2018 13:31:37 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S02]: Base table or view not found: 1146 Table 'MX_retail_sale.UserRole' doesn't exist' in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php:39
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(39): PDOStatement->execute()
+#1 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php on line 39
+[02-May-2018 13:40:29 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(51): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[03-May-2018 12:13:04 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(51): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[07-May-2018 13:08:10 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php(258): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[04-Jul-2018 20:10:41 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 5
+[04-Jul-2018 20:10:41 Asia/Kolkata] PHP Notice:  Undefined index: UserRoleRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 6
+[04-Jul-2018 20:10:41 Asia/Kolkata] PHP Notice:  Undefined variable: UserRoleMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 11
+[04-Jul-2018 20:10:41 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[04-Jul-2018 20:10:41 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php(258): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[02-Aug-2018 16:28:25 Asia/Kolkata] PHP Notice:  Undefined variable: UserRoleMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php on line 10
+[02-Aug-2018 16:28:25 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[02-Aug-2018 16:28:25 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(51): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[08-Nov-2018 10:33:15 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 5
+[08-Nov-2018 10:33:15 Asia/Kolkata] PHP Notice:  Undefined index: UserRoleRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 6
+[08-Nov-2018 10:33:15 Asia/Kolkata] PHP Notice:  Undefined variable: UserRoleMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 11
+[08-Nov-2018 10:33:15 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[08-Nov-2018 10:33:15 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php(266): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[20-Apr-2019 07:57:00 UTC] PHP Notice:  Undefined variable: UserRoleMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php on line 10
+[20-Apr-2019 07:57:00 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[20-Apr-2019 07:57:00 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleView.php(51): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[19-Jun-2023 03:37:29 UTC] PHP Notice:  Undefined variable: PendingInvoiceR in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 873
+[19-Jun-2023 03:46:13 UTC] PHP Notice:  Undefined variable: PendingInvoiceR in /home/prachibarve2014/public_html/onscore.in/MX/pages/UserRole/UserRoleNew.php on line 873

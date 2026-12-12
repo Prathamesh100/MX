@@ -1,0 +1,8 @@
+[10-Nov-2024 12:35:48 UTC] PHP Notice:  Undefined variable: StateMAccess in /home/g1es83v0t7c3/public_html/RS/pages/State/StateView.php on line 10
+[10-Nov-2024 12:35:48 UTC] PHP Notice:  Undefined variable: LoggedInUser in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php on line 83
+[10-Nov-2024 12:35:48 UTC] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 1' in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php:84
+Stack trace:
+#0 /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php(84): PDOStatement->execute()
+#1 /home/g1es83v0t7c3/public_html/RS/pages/State/StateView.php(44): include('/home/g1es83v0t...')
+#2 {main}
+  thrown in /home/g1es83v0t7c3/public_html/RS/common/navigationbar.php on line 84

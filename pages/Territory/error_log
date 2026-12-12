@@ -1,0 +1,64 @@
+[09-Apr-2018 11:03:41 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S02]: Base table or view not found: 1146 Table 'MX_retail_sale.Employee' doesn't exist' in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php:328
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php(328): PDOStatement->execute(Array)
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php(79): CheckRefIntegrity('Employee', 'RegionTerritory...', 2)
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php on line 328
+[09-Apr-2018 13:30:33 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S02]: Base table or view not found: 1146 Table 'MX_retail_sale.Employee' doesn't exist' in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php:328
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php(328): PDOStatement->execute(Array)
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php(79): CheckRefIntegrity('Employee', 'RegionTerritory...', 6)
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php on line 328
+[02-May-2018 13:20:57 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryView.php(55): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[02-May-2018 13:23:02 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryNew.php(113): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[11-May-2018 14:36:58 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:82
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(82): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php(135): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[12-Jun-2018 16:50:55 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42S22]: Column not found: 1054 Unknown column 'RegionTerritoryHQRecID' in 'where clause'' in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php:359
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php(359): PDOStatement->execute(Array)
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php(81): CheckRefIntegrity('distributor', 'RegionTerritory...', 41)
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/functions.php on line 359
+[27-Aug-2018 11:23:45 Asia/Kolkata] PHP Notice:  Undefined variable: TerritoryMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryView.php on line 10
+[27-Aug-2018 11:23:45 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[27-Aug-2018 11:23:45 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryView.php(55): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[15-Sep-2018 15:30:55 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php on line 11
+[15-Sep-2018 15:30:55 Asia/Kolkata] PHP Notice:  Undefined index: TerritoryRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php on line 12
+[15-Sep-2018 15:30:55 Asia/Kolkata] PHP Notice:  Undefined variable: TerritoryMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php on line 15
+[15-Sep-2018 15:30:55 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[15-Sep-2018 15:30:55 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryHeadquarterNew.php(135): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83
+[15-Sep-2018 15:52:28 Asia/Kolkata] PHP Notice:  Undefined index: Edit in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryNew.php on line 11
+[15-Sep-2018 15:52:28 Asia/Kolkata] PHP Notice:  Undefined index: TerritoryRecID in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryNew.php on line 12
+[15-Sep-2018 15:52:28 Asia/Kolkata] PHP Notice:  Undefined variable: TerritoryMAccess in /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryNew.php on line 15
+[15-Sep-2018 15:52:28 Asia/Kolkata] PHP Notice:  Undefined variable: LoggedInUser in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 82
+[15-Sep-2018 15:52:28 Asia/Kolkata] PHP Fatal error:  Uncaught exception 'PDOException' with message 'SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1' in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php:83
+Stack trace:
+#0 /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php(83): PDOStatement->execute()
+#1 /home/prachibarve2014/public_html/onscore.in/MX/pages/Territory/TerritoryNew.php(113): include('/home/prachibar...')
+#2 {main}
+  thrown in /home/prachibarve2014/public_html/onscore.in/MX/common/navigationbar.php on line 83

@@ -1,0 +1,2 @@
+InvoiceNo,Invoice_Date (DD/MM/YYYY),Distributor_Code,Distributor_Name,Product_Code,Mfg_Date (DD/MM/YYYY),Expiry_Date (DD/MM/YYYY),Quantity,Rate,Category
+TDP/D/04/4095/25    ,30/01/2025,C27S0042,SHARP ENTERPRISES,T4000047,,,1,19000,INSTRUMENT
